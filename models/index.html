@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11110f">
+  <meta name="description" content="Learn how Lucid Co-Director supports cinema professionals and explore its Comfy Router language, image, video, and video-upscaling models.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="About Co-Director | Lucid Dreamworks">
+  <meta property="og:description" content="A filmmaking workspace that combines cinema-aware language assistance with controllable image and video generation.">
+  <meta property="og:url" content="https://luciddreamworks.in/models/">
+  <title>About Co-Director | Lucid Dreamworks</title>
+  <link rel="icon" type="image/png" href="../Logo%20small.png">
+  <link rel="stylesheet" href="../legal.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="/" aria-label="Lucid Dreamworks home"><span class="brand-mark" aria-hidden="true">L</span><span>Lucid Dreamworks</span></a>
+      <div class="nav-links"><a href="/">Home</a><a href="/privacy/">Privacy</a><a href="/refund/">Refunds</a><a href="/shipping/">Shipping</a><a href="https://app.luciddreamworks.in/">Lucid Co-Director</a></div>
+    </nav>
+  </header>
+  <main id="main" class="wrap">
+    <span class="eyebrow">Lucid Dreamworks / About Co-Director</span>
+    <h1>About Co-Director</h1>
+    <p class="lede">Lucid Co-Director is a filmmaking workspace designed to make generative AI practical for cinema professionals. A language model can parse a screenplay into production elements, scenes, and shots, then help shape each approved shot into a controlled visual prompt using cinematic language for framing, action, camera movement, lighting, environment, and references. Filmmakers review and refine the breakdown, prompts, and previews before generation proceeds; Comfy Router then connects those creative decisions to specialized image and video models. The result is a human-directed workflow with familiar production controls, not a substitute for creative judgment.</p>
+    <p class="policy-meta">Models and workflow details checked: December 8, 2026</p>
+
+    <div class="policy-body">
+      <section id="language-model">
+        <h2>Language model / GPT 6 Luna</h2>
+        <p>Lucid's default language model is OpenAI GPT 6 Luna, called through Comfy Router. It accepts text and image input and returns text. In the app, the language model supports Co-Director conversations, screenplay breakdowns, production suggestions, and translation of concise shot direction into structured, cinema-oriented prompts. The deployed LLM model is configurable, so an installation may use a different model or provider.</p>
+        <p>Source: <a href="https://docs.comfy.org/development/comfy-router/models/openai/gpt-6-luna/code" target="_blank" rel="noopener noreferrer">Comfy Router documentation for GPT 6 Luna</a>.</p>
+      </section>
+
+      <section id="image-model">
+        <h2>Image generation and editing / Nano Banana 2.1</h2>
+        <p>Google's Nano Banana 2.1 is the Comfy Router image model used for visual asset creation and image editing. Comfy describes prompt-led image generation with reference inputs and output up to 4K. Lucid uses it for character, prop, and environment imagery, reference-conditioned edits, and formatted character or location sheets.</p>
+        <p>Source: <a href="https://comfy.org/nano-banana/" target="_blank" rel="noopener noreferrer">Comfy's Nano Banana 2.1 page</a> and <a href="https://docs.comfy.org/development/comfy-router/models/google/gemini-nano-banana-2-1/code" target="_blank" rel="noopener noreferrer">Comfy Router model documentation</a>.</p>
+      </section>
+
+      <section id="seedance-2-5">
+        <h2>Seedance 2.5</h2>
+        <p>Comfy presents Seedance 2.5 as a cinematic video-generation model for multi-shot sequences, with audio generated alongside video. Its Comfy workflows cover text-to-video, image-to-video, and reference-guided video; Comfy also describes video extension for continuing a sequence.</p>
+        <p>In Lucid, Seedance 2.5 can be selected as the project, scene, or shot video model. Lucid currently offers 720p, 1080p, and 4K final-render choices for this model, and its shot duration control is 4–15 seconds.</p>
+        <p>Source: <a href="https://comfy.org/seedance-2.5/" target="_blank" rel="noopener noreferrer">Comfy's Seedance 2.5 page</a>.</p>
+      </section>
+
+      <section id="minimax-h3">
+        <h2>MiniMax H3</h2>
+        <p>Comfy describes MiniMax H3 as a multimodal video model that can work with text, images, video, and audio references. It generates video with native stereo audio, supports clips from 5 to 15 seconds, and offers output up to 2K through the workflows listed on Comfy's page.</p>
+        <p>In Lucid, MiniMax H3 can be selected as the project, scene, or shot video model. Lucid currently offers 768P and 2K final-render choices, with shot duration set from 4 to 15 seconds.</p>
+        <p>Source: <a href="https://comfy.org/minimax-h3/" target="_blank" rel="noopener noreferrer">Comfy's MiniMax H3 page</a>.</p>
+      </section>
+
+      <section id="wan-3">
+        <h2>Wan 3.0 Video</h2>
+        <p>Comfy describes Wan 3.0 as a video model for creating longer scenes, with text-to-video, image-to-video, and reference-to-video workflows. Comfy lists generations up to 30 seconds and resolutions from 480p through 1080p.</p>
+        <p>In Lucid, Wan 3.0 Video can be selected as the project, scene, or shot video model. Lucid currently offers 480P, 720P, and 1080P final-render choices, and limits each shot to 4–15 seconds.</p>
+        <p>Source: <a href="https://comfy.org/wan-3.0/" target="_blank" rel="noopener noreferrer">Comfy's Wan 3.0 page</a>.</p>
+      </section>
+
+      <section id="video-upscale">
+        <h2>Video upscaling / Pruna P Video Upscale</h2>
+        <p>Lucid uses Pruna P Video Upscale through Comfy Router to increase the resolution of eligible pre-vis and final video outputs. Comfy's model reference accepts a video and a target resolution, with presets from 720p through 4K; Lucid presents this as an optional upscale action where available.</p>
+        <p>Source: <a href="https://docs.comfy.org/development/comfy-router/models/pruna/p-video-upscale/code" target="_blank" rel="noopener noreferrer">Comfy Router documentation for P Video Upscale</a>.</p>
+      </section>
+
+      <section>
+        <h2>Model availability</h2>
+        <p>The models listed here are the named Comfy models used by Lucid's current default workflows. Comfy's published capabilities describe what a model can support; Lucid's project, scene, and shot controls determine which options are currently enabled in the app. The LLM model is configurable, and model availability or capabilities may change as Comfy Router and its providers are updated.</p>
+        <p>Lucid Dreamworks is an independent application built with Comfy Router. Model names and marks belong to their respective owners; this page is an informational guide and does not imply endorsement by Comfy Org.</p>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <a class="brand" href="/" aria-label="Lucid Dreamworks home"><span class="brand-mark" aria-hidden="true">L</span><span>Lucid Dreamworks</span></a>
+      <span class="footer-note">Made of ideas, pixels &amp; possibility.</span>
+      <div class="footer-links"><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a><a href="/refund/">Refunds</a><a href="/shipping/">Shipping</a><a href="mailto:luciddreamworks.ai@gmail.com">Contact</a></div>
+    </div>
+  </footer>
+</body>
+</html>
