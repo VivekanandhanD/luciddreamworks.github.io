@@ -1,5 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
-
+@font-face {
+  font-family: Manrope;
+  src: url("/assets/manrope.woff2") format("woff2");
+  font-weight: 400 800;
+  font-display: swap;
+}
 :root {
   color-scheme: dark;
   --ink: #11110f;
@@ -7,8 +11,8 @@
   --muted: #aaa99f;
   --lime: #d4ff62;
   --line: rgba(238, 237, 231, .16);
-  --mono: "DM Mono", monospace;
-  --sans: "DM Sans", sans-serif;
+  --mono: ui-monospace, monospace;
+  --sans: Manrope, Arial, sans-serif;
   --display: "Manrope", sans-serif;
 }
 
@@ -61,3 +65,25 @@ h1 { max-width: 760px; margin: 18px 0 14px; font: 500 clamp(42px, 8vw, 72px)/1.0
   .policy-meta { margin-bottom: 38px; }
   .footer-inner { align-items: flex-start; }
 }
+
+.game { --ink: #0e1214; --paper: #fffaf0; --lime: #ffc781; --muted: #b9b9b4; }
+.game .brand { letter-spacing: -.035em; font-size: 17px; }
+.game .brand svg { width: 29px; }
+.game .eyebrow { color: var(--lime); }
+.game h1 { font-weight: 600; letter-spacing: -.055em; line-height: 1.12; }
+.game h3 { font-size: 17px; margin: 24px 0 8px; }
+.game .policy-body p, .game .policy-body li { font-size: 16px; color: #d0cfca; }
+.game strong { color: var(--paper); }
+.game .footer-note { text-decoration: none; }
+.game code { font-size: .92em; color: var(--paper); }
+.game .policy-body { overflow-wrap: anywhere; }
+.game .policy-body :target { scroll-margin-top: 24px; }
+.game .policy-body :target h2 { color: var(--lime); }
+.game-link { display: inline-block; margin: 18px 0 0; font-size: 14px; }
+@media (max-width: 740px) {
+  .nav { align-items: flex-start; flex-direction: column; padding-block: 19px; gap: 14px; }
+  .nav-links { gap: 10px 16px; }
+  .footer-links { gap: 12px 16px; }
+  .policy-body, .lede { overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
