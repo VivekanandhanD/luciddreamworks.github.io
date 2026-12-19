@@ -67,8 +67,7 @@ h1 { max-width: 760px; margin: 18px 0 14px; font: 500 clamp(42px, 8vw, 72px)/1.0
 }
 
 .game { --ink: #0e1214; --paper: #fffaf0; --lime: #ffc781; --muted: #b9b9b4; }
-.game .brand { letter-spacing: -.035em; font-size: 17px; }
-.game .brand svg { width: 29px; }
+.game .brand-mark { color: #d4ff62; }
 .game .eyebrow { color: var(--lime); }
 .game h1 { font-weight: 600; letter-spacing: -.055em; line-height: 1.12; }
 .game h3 { font-size: 17px; margin: 24px 0 8px; }

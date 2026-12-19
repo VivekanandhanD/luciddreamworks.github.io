@@ -36,8 +36,18 @@ em { font: italic 400 1.1em/.96 "Instrument Serif", Georgia, serif; letter-spaci
   align-items: center;
   gap: .65rem;
 }
-.wordmark { font-weight: 750; font-size: 19px; letter-spacing: -.055em; line-height: 1.1; white-space: nowrap; }
-.wordmark svg { width: 33px; }
+.wordmark { font-weight: 700; font-size: 15px; letter-spacing: -.04em; line-height: 1.1; white-space: nowrap; }
+.brand-mark {
+  display: grid;
+  width: 30px;
+  height: 30px;
+  place-items: center;
+  border: 1px solid rgba(212, 255, 98, .55);
+  border-radius: 50%;
+  color: #d4ff62;
+  font: 13px ui-monospace, monospace;
+}
+footer .wordmark { font-size: 12px; }
 .masthead {
   position: absolute;
   z-index: 2;
@@ -141,8 +151,7 @@ footer { border-top: 1px solid var(--line); font-size: 14px; }
   .frame { width: 88%; }
   .masthead { padding: 18px 0; font-size: 13px; }
   .masthead nav { justify-content: space-between; }
-  .wordmark { gap: 7px; font-size: 16px; }
-  .wordmark svg { width: 26px; height: 28px; }
+  .wordmark { gap: 7px; }
   .support { padding: 8px 13px; gap: 5px; font-size: 12px; }
   .support svg { width: 12px; }
   .flyer { left: 77%; top: 33.5%; width: 28px; }
