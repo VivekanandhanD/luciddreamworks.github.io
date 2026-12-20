@@ -12,13 +12,16 @@
   <meta property="og:title" content="Astral Drift | Lucid Dreamworks">
   <meta property="og:description" content="Take flight from a mountain valley and climb above a storm in one continuous VR world. In development for Meta Quest and SteamVR.">
   <meta property="og:url" content="https://luciddreamworks.in/">
-  <meta property="og:image" content="https://luciddreamworks.in/assets/astral-drift.jpg">
-  <meta property="og:image:alt" content="Sunrise over the Alps, an illustrative photograph by Daniel Seßler">
+  <meta property="og:image" content="https://luciddreamworks.in/assets/astral-drift.jpg?v=2">
+  <meta property="og:image:alt" content="Astral Drift logo above a suspension bridge at sunrise">
+  <meta property="og:image:width" content="1232">
+  <meta property="og:image:height" content="706">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="Logo%20small.png">
   <link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/site.css">
+  <script src="/flight.js" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#game">Skip to content</a>
@@ -34,16 +37,23 @@
 
   <main>
     <section class="hero" id="game" aria-labelledby="title">
-      <img class="sky" src="/assets/astral-drift.jpg" width="2400" height="1600" fetchpriority="high" alt="">
-      <svg class="flyer" viewBox="0 0 64 106" aria-hidden="true">
-        <path d="M28 9c0-3 2-5 5-5s5 2 5 5l-1 5-1 2 1 2 8 3c3 1 4 5 5 9l3 7 3 8 5 6-1 3-5-4-4-5-5-7-4-8-2 10 1 9-1 14-1 8 1 10-1 11 1 9-5-1-2-6 1-11-2-10-1-15-4 14-2 6-4 8-2 6v4l-6-2 1-6 3-3 3-12 1-6 1-17 2-10-2-11-4 7-3 5-6 6-1 4-3 2-2-3 3-6 6-9 4-11q1-3 5-4l9-3v-3l-1-2Z"/>
-      </svg>
+      <div class="scenery" aria-hidden="true">
+        <img class="sky current" src="/assets/flight/steam-suspension-1920.webp"
+             srcset="/assets/flight/steam-suspension-1280.webp 1280w, /assets/flight/steam-suspension-1920.webp 1920w"
+             sizes="(max-width: 740px) 640px, 100vw" width="1920" height="1080" fetchpriority="high" alt="">
+      </div>
       <div class="hero-content frame">
         <div class="pitch">
           <div class="label status"><i></i>In development</div>
-          <h1 id="title">Astral <em>Drift</em></h1>
+          <h1 id="title"><img src="/assets/flight/astral-drift.png" width="1280" height="480" alt="Astral Drift" fetchpriority="high"></h1>
           <p>Discover what it feels like to fly. Skim the ocean, weave between skyscrapers and climb above the clouds in one continuous VR world.</p>
-          <a class="button" href="#explore">Explore the game <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 2v15M3 10l7 7 7-7"/></svg></a>
+          <div class="hero-actions">
+            <a class="button" href="#explore">Explore the game <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 2v15M3 10l7 7 7-7"/></svg></a>
+            <button type="button" class="open-gallery" aria-haspopup="dialog" hidden>
+              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
+              View gallery
+            </button>
+          </div>
         </div>
         <div class="hero-bottom">
           <div class="platforms">
@@ -51,10 +61,68 @@
             <span><svg width="31" height="21" viewBox="0 0 34 22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.3"><path d="M16.7 10.8C13.4 5.4 11.3 2 8.8 2 5 2 1.8 9.5 1.8 15c0 3.4 1.5 5.1 4 5.1 2.7 0 4.6-2.2 8-7.9L17 7.3C19.3 4 21 2 24 2c4.5 0 8.1 7.1 8.1 13.6 0 2.9-1.4 4.5-4 4.5-2.8 0-4.5-1.1-7.6-5.5L14.7 6"/></svg>Meta Quest</span>
             <span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 0A12 12 0 0 0 .1 10.3l6.5 2.7a3.5 3.5 0 0 1 1.9-.6l2.9-4.3a4.6 4.6 0 1 1 4.6 4.6l-4.2 3a3.5 3.5 0 0 1-6.9.9L.3 14.7A12 12 0 1 0 12 0ZM6.2 17.1a2.6 2.6 0 1 0 1.3-3.4l1.8.7a1.9 1.9 0 1 1-1.5 3.4ZM13 8.1a3.1 3.1 0 1 0 6.2 0 3.1 3.1 0 0 0-6.2 0m.8 0a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 0 1-4.6 0" fill-rule="evenodd"/></svg>SteamVR</span>
           </div>
-          <a class="credit" href="https://unsplash.com/photos/majestic-mountain-peak-at-sunrise-with-dramatic-clouds-Qxm4RUNPCyg">Illustrative photo by Daniel Seßler <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
+          <div class="reel" role="group" aria-roledescription="slideshow" aria-label="SteamVR screenshots" hidden>
+            <button class="rotation" type="button" aria-label="Pause slideshow">
+              <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
+                <circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-opacity=".45"/>
+                <circle class="timer" cx="24" cy="24" r="22" pathLength="100" fill="none" stroke-width="2" transform="rotate(-90 24 24)"/>
+                <path class="pause" fill="currentColor" d="M18 17h4v14h-4zm8 0h4v14h-4z"/>
+                <path class="play" fill="currentColor" d="M19 16l13 8-13 8z"/>
+              </svg>
+            </button>
+            <div class="scene-title" aria-live="off" aria-atomic="true">
+              <span class="counter">01 / 05</span>
+              <span class="scene-name">Sunrise bridge</span>
+            </div>
+            <div class="frames">
+              <button type="button" data-scene="suspension" data-description="A red suspension bridge spans a rocky gorge at sunrise." aria-label="Sunrise bridge" aria-current="true">
+                <img src="/assets/flight/steam-suspension-160.webp" alt="" width="160" height="90">
+              </button>
+              <button type="button" data-scene="downtown" data-description="A flight between office towers above a long city avenue." aria-label="Downtown">
+                <img src="/assets/flight/steam-downtown-160.webp" alt="" width="160" height="90">
+              </button>
+              <button type="button" data-scene="valley" data-description="A sunlit riverbed winds between wooded hills." aria-label="Forest valley">
+                <img src="/assets/flight/steam-valley-160.webp" alt="" width="160" height="90">
+              </button>
+              <button type="button" data-scene="offshore" data-description="An offshore platform rises out of the open ocean." aria-label="Offshore">
+                <img src="/assets/flight/steam-offshore-160.webp" alt="" width="160" height="90">
+              </button>
+              <button type="button" data-scene="aurora" data-description="A green and violet aurora glows above icy peaks." aria-label="Aurora">
+                <img src="/assets/flight/steam-aurora-160.webp" alt="" width="160" height="90">
+              </button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
+
+    <dialog class="gallery" aria-label="Astral Drift screenshot gallery">
+      <div class="viewer">
+        <div class="viewer-top">
+          <div class="label">Astral Drift</div>
+          <div class="editions" role="group" aria-label="Screenshot platform">
+            <button type="button" data-edition="steam" aria-pressed="true">SteamVR</button>
+            <button type="button" data-edition="meta" aria-pressed="false">Meta Quest</button>
+          </div>
+          <button type="button" class="close" aria-label="Close gallery" autofocus>
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
+          </button>
+        </div>
+        <div class="still"><img alt="" width="1920" height="1080"></div>
+        <div class="viewer-bottom">
+          <button type="button" class="previous" aria-label="Previous scene">
+            <svg viewBox="0 0 24 24" width="23" height="23" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="m11 4-8 8 8 8M3 12h18"/></svg>
+          </button>
+          <div class="caption" aria-live="polite" aria-atomic="true">
+            <span class="counter"></span>
+            <span class="scene-name"></span>
+          </div>
+          <button type="button" class="next" aria-label="Next scene">
+            <svg viewBox="0 0 24 24" width="23" height="23" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="m13 4 8 8-8 8M21 12H3"/></svg>
+          </button>
+        </div>
+      </div>
+    </dialog>
 
     <section class="block frame" id="explore" aria-labelledby="flight">
       <div class="label kicker">Astral Drift &nbsp; / &nbsp; Single-player VR</div>
