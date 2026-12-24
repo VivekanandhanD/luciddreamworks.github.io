@@ -177,4 +177,9 @@
 
   startSlide();
   reel.hidden = open.hidden = false;
+  if (location.hash === '#gallery') {
+    open.focus({preventScroll: true});
+    open.click();
+    history.replaceState(null, '', location.pathname + location.search);
+  }
 })();

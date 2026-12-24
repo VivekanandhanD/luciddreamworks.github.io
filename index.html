@@ -3,188 +3,119 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101416">
+  <meta name="theme-color" content="#0d0f11">
   <meta name="google-site-verification" content="7S1VlxtddyjvxfEwO3pHRYY0SEzp1kGIBsETY5MjNew">
-  <title>Astral Drift — A VR flight game by Lucid Dreamworks</title>
-  <meta name="description" content="Discover the power of flight in Astral Drift, a single-player VR game in development for Meta Quest and SteamVR. Also from Lucid Dreamworks, meet Lucid Co-Director.">
+  <title>Lucid Dreamworks — Games, filmmaking tools and films</title>
+  <meta name="description" content="Explore Astral Drift, a VR flight game, and Lucid Co-Director, an AI filmmaking app. Watch short films and visual effects work from Lucid Dreamworks.">
   <link rel="canonical" href="https://luciddreamworks.in/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Astral Drift | Lucid Dreamworks">
-  <meta property="og:description" content="Take flight from a mountain valley and climb above a storm in one continuous VR world. In development for Meta Quest and SteamVR.">
+  <meta property="og:title" content="Lucid Dreamworks — Games, filmmaking tools and films">
+  <meta property="og:description" content="The independent studio behind Astral Drift and Lucid Co-Director.">
   <meta property="og:url" content="https://luciddreamworks.in/">
-  <meta property="og:image" content="https://luciddreamworks.in/assets/astral-drift.jpg?v=2">
-  <meta property="og:image:alt" content="Astral Drift logo above a suspension bridge at sunrise">
-  <meta property="og:image:width" content="1232">
-  <meta property="og:image:height" content="706">
+  <meta property="og:image" content="https://luciddreamworks.in/assets/studio/showcase.jpg">
+  <meta property="og:image:alt" content="Astral Drift and Lucid Co-Director by Lucid Dreamworks">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="Logo%20small.png">
+  <link rel="icon" type="image/png" href="/Logo%20small.png">
   <link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/site.css">
-  <script src="/flight.js" defer></script>
+  <link rel="stylesheet" href="/studio.css">
+  <script src="/studio.js" defer></script>
 </head>
 <body id="top">
-  <a class="skip" href="#game">Skip to content</a>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="forward" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+    <symbol id="photos" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m3 17 5-5 4 4 4-6 5 7"/><circle cx="9" cy="9" r="1"/></symbol>
+  </svg>
   <header class="masthead frame">
-    <a class="wordmark" href="#top"><span class="brand-mark" aria-hidden="true">L</span><span>Lucid Dreamworks</span></a>
+    <a class="wordmark" href="/"><span class="brand-mark" aria-hidden="true">L</span>Lucid Dreamworks</a>
     <nav aria-label="Main">
-      <a href="#game">Astral Drift</a>
-      <a href="#co-director">Co-Director</a>
+      <a href="#projects">Projects</a>
+      <a href="#youtube">YouTube</a>
       <a href="#studio">Studio</a>
     </nav>
-    <a class="support" href="/astral-drift/support/">Player support <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
+    <a class="support" href="mailto:luciddreamworks.ai@gmail.com">Get in touch <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
   </header>
+  <main class="frame">
+    <div class="intro">
+      <h1>Lucid <em>Dreamworks</em><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 0v40M0 20h40M6 6l28 28M6 34 34 6"/></svg></h1>
+      <p>An independent studio making VR games, AI filmmaking tools and short films.</p>
+    </div>
 
-  <main>
-    <section class="hero" id="game" aria-labelledby="title">
-      <div class="scenery" aria-hidden="true">
-        <img class="sky current" src="/assets/flight/steam-suspension-1920.webp"
-             srcset="/assets/flight/steam-suspension-1280.webp 1280w, /assets/flight/steam-suspension-1920.webp 1920w"
-             sizes="(max-width: 740px) 640px, 100vw" width="1920" height="1080" fetchpriority="high" alt="">
-      </div>
-      <div class="hero-content frame">
-        <div class="pitch">
-          <div class="label status"><i></i>In development</div>
-          <h1 id="title"><img src="/assets/flight/astral-drift.png" width="1280" height="480" alt="Astral Drift" fetchpriority="high"></h1>
-          <p>Discover what it feels like to fly. Skim the ocean, weave between skyscrapers and climb above the clouds in one continuous VR world.</p>
-          <div class="hero-actions">
-            <a class="button" href="#explore">Explore the game <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M10 2v15M3 10l7 7 7-7"/></svg></a>
-            <button type="button" class="open-gallery" aria-haspopup="dialog" hidden>
-              <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg>
-              View gallery
-            </button>
+    <section class="projects" id="projects" aria-label="Studio projects">
+      <article class="project" id="game">
+        <img class="art" src="/assets/flight/steam-suspension-1280.webp" alt="Flying toward a suspension bridge at sunrise in Astral Drift" fetchpriority="high">
+        <div class="kind"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h12q3 0 3.5 4l.5 7q0 3-3 3h-2q-2 0-3.4-2.5Q12 14 10.4 16.5T7 19H5q-3 0-3-3l.5-7Q3 5 6 5Z"/><path d="M6 10v2m12-2v2"/></svg> VR game</div>
+        <div class="project-copy">
+          <div class="availability">In development · Meta Quest &amp; SteamVR</div>
+          <h2>Astral Drift</h2>
+          <p>Skim the waves, dive through canyons and climb above the clouds in one continuous VR world.</p>
+          <div class="links">
+            <a class="visit" href="/astral-drift/">Explore game <svg class="icon" aria-hidden="true"><use href="#forward"/></svg></a>
+            <a class="preview" href="/astral-drift/#gallery"><svg class="icon" aria-hidden="true"><use href="#photos"/></svg>View gallery</a>
           </div>
         </div>
-        <div class="hero-bottom">
-          <div class="platforms">
-            <span class="label">Coming to</span>
-            <span><svg width="31" height="21" viewBox="0 0 34 22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3.3"><path d="M16.7 10.8C13.4 5.4 11.3 2 8.8 2 5 2 1.8 9.5 1.8 15c0 3.4 1.5 5.1 4 5.1 2.7 0 4.6-2.2 8-7.9L17 7.3C19.3 4 21 2 24 2c4.5 0 8.1 7.1 8.1 13.6 0 2.9-1.4 4.5-4 4.5-2.8 0-4.5-1.1-7.6-5.5L14.7 6"/></svg>Meta Quest</span>
-            <span><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 0A12 12 0 0 0 .1 10.3l6.5 2.7a3.5 3.5 0 0 1 1.9-.6l2.9-4.3a4.6 4.6 0 1 1 4.6 4.6l-4.2 3a3.5 3.5 0 0 1-6.9.9L.3 14.7A12 12 0 1 0 12 0ZM6.2 17.1a2.6 2.6 0 1 0 1.3-3.4l1.8.7a1.9 1.9 0 1 1-1.5 3.4ZM13 8.1a3.1 3.1 0 1 0 6.2 0 3.1 3.1 0 0 0-6.2 0m.8 0a2.3 2.3 0 1 1 4.6 0 2.3 2.3 0 0 1-4.6 0" fill-rule="evenodd"/></svg>SteamVR</span>
-          </div>
-          <div class="reel" role="group" aria-roledescription="slideshow" aria-label="SteamVR screenshots" hidden>
-            <button class="rotation" type="button" aria-label="Pause slideshow">
-              <svg viewBox="0 0 48 48" width="44" height="44" aria-hidden="true">
-                <circle cx="24" cy="24" r="22" fill="none" stroke="currentColor" stroke-opacity=".45"/>
-                <circle class="timer" cx="24" cy="24" r="22" pathLength="100" fill="none" stroke-width="2" transform="rotate(-90 24 24)"/>
-                <path class="pause" fill="currentColor" d="M18 17h4v14h-4zm8 0h4v14h-4z"/>
-                <path class="play" fill="currentColor" d="M19 16l13 8-13 8z"/>
-              </svg>
-            </button>
-            <div class="scene-title" aria-live="off" aria-atomic="true">
-              <span class="counter">01 / 05</span>
-              <span class="scene-name">Sunrise bridge</span>
-            </div>
-            <div class="frames">
-              <button type="button" data-scene="suspension" data-description="A red suspension bridge spans a rocky gorge at sunrise." aria-label="Sunrise bridge" aria-current="true">
-                <img src="/assets/flight/steam-suspension-160.webp" alt="" width="160" height="90">
-              </button>
-              <button type="button" data-scene="downtown" data-description="A flight between office towers above a long city avenue." aria-label="Downtown">
-                <img src="/assets/flight/steam-downtown-160.webp" alt="" width="160" height="90">
-              </button>
-              <button type="button" data-scene="valley" data-description="A sunlit riverbed winds between wooded hills." aria-label="Forest valley">
-                <img src="/assets/flight/steam-valley-160.webp" alt="" width="160" height="90">
-              </button>
-              <button type="button" data-scene="offshore" data-description="An offshore platform rises out of the open ocean." aria-label="Offshore">
-                <img src="/assets/flight/steam-offshore-160.webp" alt="" width="160" height="90">
-              </button>
-              <button type="button" data-scene="aurora" data-description="A green and violet aurora glows above icy peaks." aria-label="Aurora">
-                <img src="/assets/flight/steam-aurora-160.webp" alt="" width="160" height="90">
-              </button>
-            </div>
+      </article>
+
+      <article class="project" id="co-director">
+        <img class="art" src="/assets/studio/quiet-tide.webp" alt="A lighthouse keeper on a stormy shore in The Quiet Tide, a Co-Director sample project" fetchpriority="high">
+        <div class="kind"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2ZM3 10l-1-4 18-4 1 4-18 4ZM7 5l3 3m3-4 3 3"/></svg> AI filmmaking</div>
+        <div class="project-copy">
+          <div class="availability available">Live · Web app</div>
+          <h2>Lucid Co-Director</h2>
+          <p>Turn an idea or script into a storyboard. Direct each shot in your own words and keep characters consistent.</p>
+          <div class="links">
+            <a class="visit" href="https://app.luciddreamworks.in/">Open app <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
+            <a class="preview" id="preview" href="/assets/studio/shot.webp"><svg class="icon" aria-hidden="true"><use href="#photos"/></svg>Preview workspace</a>
           </div>
         </div>
-      </div>
+      </article>
+      <!-- Add the next project here. The grid creates new rows automatically. -->
     </section>
 
-    <dialog class="gallery" aria-label="Astral Drift screenshot gallery">
-      <div class="viewer">
-        <div class="viewer-top">
-          <div class="label">Astral Drift</div>
-          <div class="editions" role="group" aria-label="Screenshot platform">
-            <button type="button" data-edition="steam" aria-pressed="true">SteamVR</button>
-            <button type="button" data-edition="meta" aria-pressed="false">Meta Quest</button>
-          </div>
-          <button type="button" class="close" aria-label="Close gallery" autofocus>
-            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg>
-          </button>
+    <dialog id="workspace" aria-labelledby="sample-title">
+      <div class="dialog-bar">
+        <h2 id="sample-title">The Quiet Tide <span>· Lucid Co-Director</span></h2>
+        <form method="dialog"><button aria-label="Close preview" autofocus><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></form>
+      </div>
+      <a class="full" href="/assets/studio/shot.webp" target="_blank" rel="noopener" aria-label="Open full-size preview in a new tab"><img alt=""></a>
+      <div class="dialog-bar">
+        <div role="group" aria-label="Project views">
+          <button type="button" data-view="shot" aria-pressed="true">Shot editor</button>
+          <button type="button" data-view="storyboard" aria-pressed="false">Storyboard</button>
         </div>
-        <div class="still"><img alt="" width="1920" height="1080"></div>
-        <div class="viewer-bottom">
-          <button type="button" class="previous" aria-label="Previous scene">
-            <svg viewBox="0 0 24 24" width="23" height="23" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="m11 4-8 8 8 8M3 12h18"/></svg>
-          </button>
-          <div class="caption" aria-live="polite" aria-atomic="true">
-            <span class="counter"></span>
-            <span class="scene-name"></span>
-          </div>
-          <button type="button" class="next" aria-label="Next scene">
-            <svg viewBox="0 0 24 24" width="23" height="23" stroke="currentColor" stroke-width="1.7" fill="none" aria-hidden="true"><path d="m13 4 8 8-8 8M21 12H3"/></svg>
-          </button>
-        </div>
+        <a class="preview" href="https://app.luciddreamworks.in/">Open app <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
       </div>
     </dialog>
 
-    <section class="block frame" id="explore" aria-labelledby="flight">
-      <div class="label kicker">Astral Drift &nbsp; / &nbsp; Single-player VR</div>
-      <div class="grid">
-        <div>
-          <h2 id="flight">Your first <em>flight.</em></h2>
-          <p class="lead">Hold both grips until your hands glow, then let go. Start with a hover. The more time you spend in the air, the faster you can fly.</p>
-          <a class="text-link" href="/astral-drift/support/#controls">View controller guide <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
+    <section id="youtube" class="channel" aria-labelledby="films">
+      <div>
+        <div class="channel-logo">
+          <svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true"><rect x="0" y="1" width="30" height="20" rx="6" fill="#ff0033"/><path d="M12 6.5v9l8-4.5z" fill="white"/></svg>
+          YouTube
         </div>
-        <div class="routes">
-          <details name="flight" open>
-            <summary><span>01</span> Guided flight</summary>
-            <p>Follow the rings out of a forest valley. Leave a wake across the bay, fly through a glass office and rise above the storm. Skip the guide at any point and keep flying.</p>
-          </details>
-          <details name="flight">
-            <summary><span>02</span> Free flight</summary>
-            <p>Pick a starting point and follow the horizon. The world takes shape as you travel, from desert dunes to busy city streets. Dive beneath the waves or skim the treetops to scatter wildlife.</p>
-          </details>
-          <details name="flight">
-            <summary><span>03</span> Ridge Run</summary>
-            <p>Thread twelve rings on a timed descent to the sea. Ease off before each bend, boost on the way out and try to beat your best time of the session.</p>
-          </details>
-        </div>
+        <h2 id="films">Studio <em>films</em></h2>
+        <p>Watch our short films and experiments with visual effects. Follow Lucid Dreamworks on YouTube for new projects.</p>
+        <a class="text-link" href="https://www.youtube.com/@LucidDreamWorksAI">Visit the channel <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
       </div>
-      <nav class="quick" aria-label="Astral Drift resources">
-        <a href="/astral-drift/support/">Player support</a><a href="/astral-drift/privacy/">Game privacy</a><a href="/astral-drift/delete-data/">Delete data</a><a href="/astral-drift/terms/">Player terms</a>
-      </nav>
-    </section>
-
-    <section class="app" id="co-director" aria-labelledby="app-title">
-      <div class="block frame">
-        <div class="label kicker">Also from Lucid Dreamworks &nbsp; / &nbsp; Web app</div>
-        <div class="grid">
-          <div>
-            <h2 id="app-title">Lucid <em>Co-Director</em></h2>
-            <p class="lead">Tell a story in your own words or upload a script. Work with an AI co-director to build a storyboard and generate video one shot at a time.</p>
-            <div class="actions">
-              <a class="button" href="https://app.luciddreamworks.in/">Try Co-Director <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
-              <a class="text-link" href="/models/">About the models <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
-            </div>
-          </div>
-          <ol class="process">
-            <li><h3>Start with a script</h3><p>Talk through your idea in chat or follow the script wizard.</p></li>
-            <li><h3>Build a storyboard</h3><p>Break a scene into shots and choose how to frame each one.</p></li>
-            <li><h3>Direct the camera</h3><p>Set the camera movement, generate a take and refine it before moving to the next shot.</p></li>
-          </ol>
-        </div>
+      <div id="work">
+        <a class="film" href="https://www.youtube.com/watch?v=F1oZ60mYnk4" aria-label="Watch Generic Coffee Ad on YouTube">
+          <img src="/assets/studio/coffee.jpg" width="1280" height="720" loading="lazy" alt="Generic Coffee Ad">
+          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M15 11v18l15-9z" fill="currentColor"/></svg>
+        </a>
       </div>
     </section>
 
-    <section class="block frame" id="studio" aria-labelledby="studio-title">
-      <div class="label kicker">The studio</div>
-      <div class="grid">
-        <div>
-          <h2 id="studio-title">Lucid <em>Dreamworks</em></h2>
-          <p class="lead" id="services">We make VR games, filmmaking tools, short films and visual effects. We also work with brands on AI-assisted advertising, product films and digital campaigns.</p>
-          <a class="text-link" id="contact" href="mailto:luciddreamworks.ai@gmail.com">luciddreamworks.ai@gmail.com <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
-        </div>
-        <div id="work">
-          <iframe title="A film by Lucid Dreamworks" loading="lazy" src="https://www.youtube-nocookie.com/embed/F1oZ60mYnk4" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>
-          <a class="text-link" href="https://www.youtube.com/@LucidDreamWorksAI">Visit our YouTube channel <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
-        </div>
+    <section id="studio" class="about" aria-labelledby="about-title">
+      <div>
+        <div class="label">The studio</div>
+        <h2 id="about-title">Work <em>with us</em></h2>
+      </div>
+      <div>
+        <p id="services">Alongside our games and filmmaking tools, we work with brands on product films, visual effects and AI-assisted advertising.</p>
+        <a class="text-link" id="contact" href="mailto:luciddreamworks.ai@gmail.com">luciddreamworks.ai@gmail.com <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
       </div>
     </section>
   </main>
@@ -204,6 +135,7 @@
         </nav>
         <nav aria-label="Studio and app links">
           <h3>Website &amp; Co-Director</h3>
+          <a href="/models/">About the models</a>
           <a href="/privacy/">Privacy policy</a>
           <a href="/terms/">Terms of service</a>
           <a href="/refund/">Refunds</a>
