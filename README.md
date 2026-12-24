@@ -9,5 +9,10 @@ Copy one `article.project` inside `#projects` in `index.html`, give it a unique 
 ## Content
 
 - `astral-drift/` hosts the flight experience and player resources. Its gallery uses `flight.js` and `assets/flight/`.
-- `assets/studio/` contains The Quiet Tide artwork and a signed-out workspace capture from Lucid Co-Director, the channel's Generic Coffee Ad poster and the studio social preview.
-- Update the poster, film URL and accessible label together when changing the featured YouTube video.
+- `assets/studio/` contains The Quiet Tide artwork and a signed-out workspace capture from Lucid Co-Director, the studio social preview and posters for the YouTube catalog.
+
+## YouTube catalog
+
+The homepage lists the public [channel uploads](https://www.youtube.com/playlist?list=UUeNBVESNbAH3hrQvfkD1r7g), including Shorts. The catalog is static. It uses local posters and links to YouTube for playback. No API key, background service or GitHub Actions job is required.
+
+For each new upload, copy a `#work .film` link in `index.html`. Update the watch or Shorts URL, local poster, duration, category, title and optional `data-keywords` for search. Keep the category spelling consistent. The buttons follow the order of the first video in each category. Visitors without JavaScript can still see every video.

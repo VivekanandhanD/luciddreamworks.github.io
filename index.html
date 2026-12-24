@@ -91,21 +91,59 @@
     </dialog>
 
     <section id="youtube" class="channel" aria-labelledby="films">
-      <div>
-        <div class="channel-logo">
-          <svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true"><rect x="0" y="1" width="30" height="20" rx="6" fill="#ff0033"/><path d="M12 6.5v9l8-4.5z" fill="white"/></svg>
-          YouTube
+      <div class="channel-heading">
+        <div>
+          <div class="channel-logo">
+            <svg width="30" height="22" viewBox="0 0 30 22" aria-hidden="true"><rect x="0" y="1" width="30" height="20" rx="6" fill="#ff0033"/><path d="M12 6.5v9l8-4.5z" fill="white"/></svg>
+            YouTube
+          </div>
+          <h2 id="films">Studio <em>films</em></h2>
         </div>
-        <h2 id="films">Studio <em>films</em></h2>
-        <p>Watch our short films and experiments with visual effects. Follow Lucid Dreamworks on YouTube for new projects.</p>
         <a class="text-link" href="https://www.youtube.com/@LucidDreamWorksAI">Visit the channel <svg class="icon" aria-hidden="true"><use href="#out"/></svg></a>
       </div>
-      <div id="work">
-        <a class="film" href="https://www.youtube.com/watch?v=F1oZ60mYnk4" aria-label="Watch Generic Coffee Ad on YouTube">
-          <img src="/assets/studio/coffee.jpg" width="1280" height="720" loading="lazy" alt="Generic Coffee Ad">
-          <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M15 11v18l15-9z" fill="currentColor"/></svg>
+      <div class="film-tools" hidden>
+        <div class="categories" role="group" aria-label="Filter by category"></div>
+        <label class="film-search">
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" placeholder="Search videos" aria-label="Search videos" aria-controls="work">
+        </label>
+      </div>
+      <p class="film-status" role="status"></p>
+      <div id="work" class="films">
+        <a class="film" href="https://www.youtube.com/watch?v=IpKBXgDWC1M" data-keywords="TN CM Vijay AI Video Showcase">
+          <div class="poster">
+            <img src="/assets/studio/vandalur-tiger.jpg" width="1280" height="720" loading="lazy" alt="">
+            <span>0:18</span>
+          </div>
+          <span class="category">AI showcases</span>
+          <h3>Vandalur Tiger <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3>
+        </a>
+        <a class="film" href="https://www.youtube.com/watch?v=n2c5kAtkrSc" data-keywords="Madurai Sambavam AI short film based on true event">
+          <div class="poster">
+            <img src="/assets/studio/water-pocket.jpg" width="1280" height="720" loading="lazy" alt="">
+            <span>2:24</span>
+          </div>
+          <span class="category">Short films</span>
+          <h3>Water Pocket <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3>
+        </a>
+        <a class="film" href="https://www.youtube.com/watch?v=F1oZ60mYnk4" data-keywords="Lucid AI">
+          <div class="poster">
+            <img src="/assets/studio/coffee.jpg" width="1280" height="720" loading="lazy" alt="">
+            <span>0:34</span>
+          </div>
+          <span class="category">Advertising</span>
+          <h3>Generic Coffee Ad <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3>
+        </a>
+        <a class="film" href="https://www.youtube.com/shorts/K5x-ToyFGb0" data-keywords="The ad vs reality Lucid AI YouTube Shorts">
+          <div class="poster">
+            <img src="/assets/studio/coffee-short.jpg" width="1280" height="720" loading="lazy" alt="">
+            <span>0:34</span>
+          </div>
+          <span class="category">Advertising</span>
+          <h3>Generic Coffee Ad · Short <svg class="icon" aria-hidden="true"><use href="#out"/></svg></h3>
         </a>
       </div>
+      <button class="clear-films" type="button" hidden>Show all videos</button>
     </section>
 
     <section id="studio" class="about" aria-labelledby="about-title">
