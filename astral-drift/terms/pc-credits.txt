@@ -46,6 +46,10 @@ https://creativecommons.org/publicdomain/zero/1.0/
 
 Height and dimensions from the tower operator
 https://www.toureiffel.paris/en/the-monument/key-figures
+Forecourt and first-floor layout references, SETE and Bellapart.
+Lucid Dreamworks rebuilt the open deck, entrances and pedestrian surfaces.
+https://www.toureiffel.paris/en/explore/parvis
+https://www.bellapart.com/project/tour-eiffel/
 
 Christ the Redeemer by JuanG3D, 2014. CC BY 4.0.
 https://sketchfab.com/3d-models/christ-the-redeemer-d143e5357efd42529777438d0f72c79c
@@ -223,7 +227,9 @@ https://pnoa.ign.es/pnoa-imagen/ortofotos-pnoa-maxima-actualidad
 https://creativecommons.org/licenses/by/4.0/
 
 Giza plateau, Sphinx, causeways, temples and satellite pyramids
-Giza3D.stl (CC0 1.0), adapted to the game's local terrain and masonry.
+Giza3D.stl by Drummyfish (CC0 1.0), fitted to local terrain.
+Lucid Dreamworks reconstructed the masonry, tombs and weathered
+satellite pyramids. Erosion and rubble are artistic approximations.
 https://commons.wikimedia.org/wiki/File:Giza3D.stl
 https://creativecommons.org/publicdomain/zero/1.0/
 
@@ -272,7 +278,8 @@ https://opendatacommons.org/licenses/odbl/1-0/
 Tokyo, Chiyoda City. 3D City Model provided by Japan's Ministry of Land,
 Infrastructure, Transport and Tourism, Project PLATEAU. CC BY 4.0.
 Textured building extracts reprojected, vertically aligned, tiled and
-combined into texture atlases. These changes are by Lucid Dreamworks.
+combined into texture atlases. Lucid Dreamworks added close-range glazing,
+frames and lighting. Window patterns are approximations.
 https://plateau.geospatial.jp/main/data/3d-tiles/bldg/13100_tokyo/13101_chiyoda-ku/texture/tileset.json
 https://www.mlit.go.jp/plateau/site-policy/
 https://creativecommons.org/licenses/by/4.0/
