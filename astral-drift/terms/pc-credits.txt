@@ -1,0 +1,380 @@
+Astral Drift | Third-party asset notices
+
+Astral Drift uses Unreal® Engine. Unreal® is a trademark or registered trademark
+of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
+
+City Sample by Epic Games. Modular fronts fitted to the measured New York
+streets, with adapted materials, props and vehicles.
+https://www.fab.com/listings/4898e707-7855-404b-af0e-a505ee690e68
+City Sample Crowds by Epic Games. Pedestrians assembled from modular parts
+with adapted walking and idle animations. Unreal Engine use only.
+https://www.fab.com/listings/903037e9-e1ac-4f41-96e8-1683c6fa7ad4
+
+Electric Dreams Env by Epic Games. Quixel Megascans vegetation and rocks
+adapted for procedural forests and terrain.
+https://www.fab.com/listings/d79688f5-29be-4fb2-a650-2d4a813f5306
+Open World Demo Collection by Epic Games. Scots pine, field grass and
+buttercups arranged procedurally.
+https://www.fab.com/listings/3262ab8f-f64a-4124-8efd-82cb19df6249
+MAE Beech Forest by Maelstrom Library. Canopies, ferns and saplings
+adapted for regional placement and density.
+https://www.fab.com/listings/e8f4e844-fc25-4f8a-80cd-6e03c6bff2f9
+Photorealistic desert landscape 4-4 km by AlexAssets. Scrub and cacti
+placed on inland sand.
+https://www.fab.com/listings/53c28ac5-bb9a-46a4-bcad-566d9e1bc168
+Mountain Tops by Arghanion's Puzzlebox. Elevation profiles adapted for
+terrain and collision.
+https://www.fab.com/listings/8cdfadfb-5fa6-4b4e-99db-1a02b01295c2
+African Animals Pack and Animal Variety Pack by PROTOFACTOR INC.
+Meshes and animations adapted to local herds and flight responses.
+https://www.fab.com/listings/9d73ed2e-7917-4afe-9f89-e68420e6b1b7
+https://www.fab.com/listings/2dd7964c-a601-4264-a53d-465dcae1644c
+
+These Fab packs remain subject to their respective acquisition licences.
+Fab Standard and Epic Content License terms
+https://www.fab.com/eula
+https://www.unrealengine.com/en-US/eula/content
+
+Separately licensed datasets retain their own terms. The game licence does
+not restrict your rights to CC BY material. No endorsement is implied.
+
+Paris tower profile measurements adapted from 3D Model Repository model 4, revision 2
+Contributed by n42k under CC0 1.0. Runtime lattice, decks and mast rebuilt for Astral Drift.
+https://3dmr.eu/model/4/2
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Height and dimensions from the tower operator
+https://www.toureiffel.paris/en/the-monument/key-figures
+
+Christ the Redeemer by JuanG3D, 2014. CC BY 4.0.
+https://sketchfab.com/3d-models/christ-the-redeemer-d143e5357efd42529777438d0f72c79c
+https://creativecommons.org/licenses/by/4.0/
+Adapted from the Objaverse copy. Removed the print stand, adjusted the arm
+span, height and orientation and added a new pedestal and soapstone surface.
+
+Rio de Janeiro aerial imagery
+Instituto Pereira Passos, PCRJ. Mosaico de trueortofotos 2019.
+https://pgeo3.rio.rj.gov.br/arcgis/rest/services/Imagens/Mosaico_2019/ImageServer/info/iteminfo
+https://creativecommons.org/licenses/by/4.0/
+Cropped and reprojected around Corcovado for the terrain and roof surfaces.
+
+Riga aerial imagery
+Latvian Geospatial Information Agency (LGIA), orthophotography cycle 3, 2007-2008
+https://s3.storage.pub.lvdc.gov.lv/lgia-opendata/pakalpojumu%20kartinas/WMTS_3_cikls_RGB_ortofotokarte_2007_2008_kartina.pdf
+https://wms.lgia.gov.lv/open/rest/services/OPEN_DATA/Ortofoto3_rgb/MapServer
+https://creativecommons.org/licenses/by/4.0/
+Cropped and reprojected for the terrain and roof surfaces. Blended with local materials.
+
+PC building surveys and roof finishes
+Lucid Dreamworks cropped, reprojected and triangulated the following building
+models, aligned them with mapped streets and prepared streamable sections.
+Photography was resampled or packed into texture atlases. Local materials
+replace or supplement the original surfaces.
+
+Amsterdam, Netherlands. © 3DBAG by tudelft3d and 3DGI, v20250903.
+3D geoinformation research group (TU Delft) and 3DGI. CC BY 4.0.
+https://docs.3dbag.nl/en/copyright/
+https://3dbag.nl/
+https://creativecommons.org/licenses/by/4.0/
+
+Helsinki, Finland. City of Helsinki, Helsinki 3D city information model.
+LoD2 extract via TU Delft CityJSON. CC BY 4.0.
+https://hri.fi/data/en_GB/dataset/helsingin-3d-kaupunkimalli
+https://cityjson.open3d.city/cityjsonseq/Helsinki.city.jsonl
+https://creativecommons.org/licenses/by/4.0/
+
+Riga, Latvia. Rīgas dome, Rīgas apkaimju LOD2 modeļi. CC BY 4.0.
+https://data.gov.lv/dati/lv/dataset/rigas-apkaimju-lod2-modeli
+https://creativecommons.org/licenses/by/4.0/
+
+Hamburg, Germany. Freie und Hansestadt Hamburg, Landesbetrieb Geoinformation
+und Vermessung (LGV). 3D-Gebäudemodell LoD2-DE Hamburg 2023 and DOP 2025
+unbelaubt, Hamburg-Mitte. dl-de/by-2-0.
+https://suche.transparenz.hamburg.de/dataset/3d-gebaeudemodell-lod2-de-hamburg
+https://suche.transparenz.hamburg.de/dataset/luftbilder-hamburg-dop-zeitreihe-unbelaubt2
+https://www.govdata.de/dl-de/by-2-0
+
+Lyon, France. Métropole de Lyon, Maquettes 3D texturées 2018.
+https://www.data.gouv.fr/datasets/maquettes-3d-texturees-2018-des-communes-de-la-metropole-de-lyon
+Strasbourg, France. Eurométropole de Strasbourg, Maquette 3D 2022.
+https://data.strasbourg.eu/explore/dataset/odata3d_maquette_2022/
+Both French building surveys use Licence Ouverte 2.0.
+https://www.etalab.gouv.fr/licence-ouverte-open-licence/
+
+Poly Haven, CC0 1.0. Adapted colour and normal maps.
+Clay Roof Tiles 02 by Amal Kumar https://polyhaven.com/a/clay_roof_tiles_02
+Grey Roof 01 by Rob Tuytel https://polyhaven.com/a/grey_roof_01
+Red Brick 03 by Rob Tuytel https://polyhaven.com/a/red_brick_03
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Prague textured mesh, 2023
+data base © IPR Praha
+https://www.arcgis.com/home/item.html?id=92d2d376599c4fd2b6600ed46db7402e
+https://geoportalpraha.cz/en/data-and-services/open-data
+https://creativecommons.org/licenses/by/4.0/
+Modified for PC. Local reprojection, street removal, grade adjustment and texture atlases.
+
+WebXR Input Profiles, oculus-hand (right.glb), converted to controller space
+https://github.com/immersive-web/webxr-input-profiles/tree/f4992299601614adbfefd398dc8e281556bb7444/packages/assets
+
+MIT License
+
+Copyright (c) 2019 Amazon
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice (including the next
+paragraph) shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Landscapes Pack by DigitalTris Studio
+https://www.fab.com/listings/c6a8fa58-84f1-4bb8-935d-a3467e9fe58d
+
+The original grass mesh, materials and textures are available under
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+AstralDrift uses a selection of the grass assets, converts the mesh to
+Unreal Engine 5 and places grass patches procedurally. The license applies to
+that material. The game's terms do not restrict rights granted by CC BY.
+The material is provided without warranties as described in section 5
+of the license. No endorsement by DigitalTris Studio is implied.
+
+PC regional approaches contain modified Copernicus Sentinel data (2024).
+Arctic ice outline templates are adapted from a July 2020 survey, rearranged
+procedurally to represent drifting sea ice. The survey does not map 90 N.
+Neckel, Niklas; Fuchs, Niels; Birnbaum, Gerit; Hutter, Nils; Jutila, Arttu;
+Buth, Lena; von Albedyll, Luisa; Ricker, Robert; Haas, Christian (2023):
+Helicopter-borne RGB orthomosaics and photogrammetric Digital Elevation Models
+from the MOSAiC Expedition [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.949433
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+
+PC aerial insets. Cropped, resampled and reprojected into local metre grids.
+France: IGN, BD ORTHO, accessed 28 December 2026. Licence Ouverte 2.0.
+Champ de Mars: IGN, BD ORTHO 2021, accessed 29 December 2026.
+Licence Ouverte 2.0. Cropped and reprojected, lawns classified and restored,
+tree rows and gravel paths reconstructed around Place Jacques-Rueff.
+https://www.data.gouv.fr/datasets/bd-ortho-r
+Switzerland: SWISSIMAGE ©swisstopo
+https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices
+Zürich buildings: swissBUILDINGS3D 3.0 Beta 2025 ©swisstopo, tiles 1091-41 and 1091-23.
+Local reprojection, street alignment, textured roofs and reconstructed facades.
+https://www.swisstopo.admin.ch/en/landscape-model-swissbuildings3d-3-0-beta
+Netherlands: Beeldmateriaal / PDOK Luchtfoto RGB 2025, CC BY 4.0
+https://www.pdok.nl/introductie/-/article/pdok-luchtfoto-rgb-open-
+https://creativecommons.org/licenses/by/4.0/
+Map services and data available from U.S. Geological Survey, National Geospatial Program.
+© City of New York, Office of Technology and Innovation, 2024 Orthoimagery.
+Cropped, reprojected to a local 25 cm grid, tiled and blended on Lower
+Manhattan roofs. CC BY 4.0. Original data and licence:
+https://www.arcgis.com/home/item.html?id=423f15185bd04f8dad8d99fba736772f
+https://maps.nyc.gov/tiles/
+https://creativecommons.org/licenses/by/4.0/
+City of New York, NYC Open Data. Lower Manhattan widths sampled from the
+NYC Planimetric Database roadbeds and curbs. Building Footprints supplied
+additional roof heights, converted from feet to metres for matching parcels.
+https://data.cityofnewyork.us/d/i36f-5ih7
+https://data.cityofnewyork.us/d/5xvt-8cbk
+https://data.cityofnewyork.us/d/5zhs-2jue
+NYC Office of Technology and Innovation. 3-D Building Model, CityGML
+delivery areas 12 and 19. Matched, projected and triangulated walls and
+roofs for Lower Manhattan. Surfaces regraded onto local terrain.
+https://data.cityofnewyork.us/d/tnru-abg2
+https://s-media.nyc.gov/agencies/oti/DA_WISE_GML.zip
+https://www.nyc.gov/opendata/get-started/FAQs
+
+City of Niagara Falls, 2018 Ortho-Imagery Mosaic. Cropped, resampled and
+reprojected around the falls for the local terrain.
+Contains information licensed under the Open Government Licence – Niagara Falls.
+https://portal.niagarafalls.ca/opendata/imagery.html
+https://open.niagarafalls.ca/pages/terms-of-use/
+Niagara Falls riverbanks and crest lines: © OpenStreetMap contributors, ODbL.
+Flow schedule based on Niagara Treaty minima. Pool depths and spray are
+reconstructions, not survey soundings. Ring-billed gull habitat reference:
+https://ijc.org/en/nbc/watershed/faq/2
+https://ibacanada.org/mobile/site.jsp?lang=en&siteID=ON002
+
+USA: U.S. Geological Survey, The National Map, USGS Imagery Only.
+Grand Canyon, Arizona. Reprojected imagery on a 2 m grid over the South Rim
+and inner gorge. Combined with Copernicus imagery, local rock materials
+and relief normals derived from the USGS 3DEP elevation grid.
+https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map
+https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer
+Big Sur terrain around Bixby Creek Bridge, U.S. Geological Survey 3DEP.
+CA_AZ_FEMA_R9_Lidar_2017_D18, tile 10 x59y403. Reprojected, filtered and
+resampled from 1 m to 4 m with a reconstructed seabed and bridge approaches.
+https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/CA_AZ_FEMA_R9_Lidar_2017_D18/TIFF/USGS_1M_10_x59y403_CA_AZ_FEMA_R9_Lidar_2017_D18.tif
+Spain, Mallorca and Tenerife. Obra derivada de PNOA 2024 CC BY 4.0 scne.es
+https://pnoa.ign.es/pnoa-imagen/ortofotos-pnoa-maxima-actualidad
+https://creativecommons.org/licenses/by/4.0/
+
+Giza plateau, Sphinx, causeways, temples and satellite pyramids
+Giza3D.stl (CC0 1.0), adapted to the game's local terrain and masonry.
+https://commons.wikimedia.org/wiki/File:Giza3D.stl
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Agra, India. TAJ MAHAL MAIN MONUMENT 3D MODEL © 2026 ARIF X TEN.
+https://sketchfab.com/3d-models/taj-mahal-main-monument-3d-model-92577716a915486eb99cbc68df2576d8
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+Adapted by Lucid Dreamworks. Adjusted vertical proportions, material
+conversion, Nanite geometry, collision and integration with the gardens.
+Dimensions reference https://ignca.gov.in/Asi_data/82052.pdf#page=95
+
+Worn Rock Natural 01, Poly Haven. Adapted surface materials.
+https://polyhaven.com/a/worn_rock_natural_01
+CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/
+
+Statue Of Liberty Bronze Model by jerryfisher, CC BY 4.0
+https://sketchfab.com/3d-models/statue-of-liberty-bronze-model-5b9aa58d51624f01b9009b52379bf18a
+https://creativecommons.org/licenses/by/4.0/
+Adapted from the Objaverse copy. Rescaled and reoriented mesh with
+new weathered copper and gilded flame material and recreated pedestal.
+
+Smithsonian Institution, CC0 1.0. Adapted meshes and photographed
+specimen surfaces with procedural colour, scale and orientation.
+Pocillopora damicornis caespitosa
+https://sketchfab.com/3d-models/pocillopora-damicornis-caespitosa-662c5b9144334e678b871f1960c03392
+Goniastrea Favulus
+https://sketchfab.com/3d-models/goniastrea-favulus-526ede8a83f943ee868d6991a6d5a533
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Litli-Hrútur, 31 July 2023 – Birgir Vilhelm Óskarsson, Hannah I. Reynolds,
+Joaquín M. C. Belart et al., doi:10.5281/zenodo.22110234. CC BY 4.0.
+https://zenodo.org/records/22110234
+https://creativecommons.org/licenses/by/4.0/
+Reprojected and resampled elevation, surface change and orthomosaic.
+The simulated lava glow is an artistic interpretation of measured deposits.
+
+District streets and building footprints © OpenStreetMap contributors.
+Reprojected and fitted to local survey terrain. Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Heritage.adsite (Mutianyu, Petra, Chichen Itza and Machu Picchu)
+© OpenStreetMap contributors. Reprojected local paths and footprints,
+joined ways and fitted towers. Derived database under ODbL 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Tokyo, Chiyoda City. 3D City Model provided by Japan's Ministry of Land,
+Infrastructure, Transport and Tourism, Project PLATEAU. CC BY 4.0.
+Textured building extracts reprojected, vertically aligned, tiled and
+combined into texture atlases. These changes are by Lucid Dreamworks.
+https://plateau.geospatial.jp/main/data/3d-tiles/bldg/13100_tokyo/13101_chiyoda-ku/texture/tileset.json
+https://www.mlit.go.jp/plateau/site-policy/
+https://creativecommons.org/licenses/by/4.0/
+
+PC wildlife by Mint, licensed under CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+https://mint.gg/free-3d-models/american-bison
+https://mint.gg/free-3d-models/bighorn-sheep
+https://mint.gg/free-3d-models/chamois
+https://mint.gg/free-3d-models/impala-antelope
+https://mint.gg/free-3d-models/reindeer
+Lucid Dreamworks adapted scale, coordinates, materials and LODs and added
+procedural locomotion and behaviour. The ibex and tahr are reconstructions
+based on the chamois, with reshaped bodies, new horns and coat materials.
+Group positions are simulated.
+Lizard reference mesh and textures by Mint, CC0 1.0
+https://mint.gg/free-3d-models/lizard
+Adapted proportions, surface colour and movement for the three basking reptiles.
+Sea Otter by Mint, CC0 1.0 https://mint.gg/free-3d-models/sea-otter
+Adapted proportions, fur, waterline, floating and diving motion for Big Sur.
+
+Agra waterbird season reference
+Eurasian coot, eBird (Cornell Lab of Ornithology), via GBIF, CC BY 4.0.
+https://www.gbif.org/occurrence/6852943247
+https://creativecommons.org/licenses/by/4.0/
+Local observations informed seasonality. The pair, placement and movements are simulated.
+
+
+
+- **Freshwater birds** - Local records from [iNaturalist research-grade observations](https://doi.org/10.15468/ab3s5x) via GBIF under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). Mute swan in [Prague](https://www.gbif.org/occurrence/6400108992), Eurasian coot in [Zürich](https://www.gbif.org/occurrence/6253375750) and [Amsterdam](https://www.gbif.org/occurrence/6147255132), mallard in [Lyon](https://www.gbif.org/occurrence/6579144821), [Strasbourg](https://www.gbif.org/occurrence/5231014727) and [Paris](https://www.gbif.org/occurrence/6195866660). Original models and simulated movements. Sightings indicate presence only.
+- **Shorebirds** - Species presence checked via GBIF on 28 December 2026 UTC. [iNaturalist research-grade observations](https://doi.org/10.15468/ab3s5x) and [HG_JUVENILE tracks](https://doi.org/10.5281/zenodo.21279427) under [CC0](https://creativecommons.org/publicdomain/zero/1.0/). [Birda Global Observation Dataset](https://doi.org/10.15468/6kud7x) for [Bixby](https://www.gbif.org/occurrence/6570321075) and [Cornell Lab of Ornithology, eBird](https://doi.org/10.15468/aomfnb) for [Formentor](https://www.gbif.org/occurrence/6629134127) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The game uses original models and simulated flights. No observation photos or individual tracks are included.
+
+- **Helsinki Market Square** - [Orthophoto](https://www.hsy.fi/en/environmental-information/open-data/avoin-data---sivut/orthophotos-of-the-helsinki-metropolitan-area-/) © Municipalities of the area, HSY, HSL, and the Finnish Defence Forces 2023. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped, reprojected and resampled for the local terrain and building roofs.
+- **Langtang Glacier** - [22 April 2018 drone orthomosaic and DEM](https://doi.org/10.5281/zenodo.13073856) by P. D. A. Kraaijenbrink and W. W. Immerzeel, Utrecht University. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped, reprojected, resampled and vertically registered to the approach grid. Derived terrain, normals and colour.
+- **Hornsund, Svalbard** - [6 August 2024 Isbjørnhamna orthophoto and DEM](https://doi.org/10.5281/zenodo.19327625) by Zuzanna M. Swirad. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reprojected, masked and resampled the beach strip for the shoreline, surface normals and local colour.
+- **The Remarkables** - [Otago rural photography 2019-2021](https://nz-imagery.s3-ap-southeast-2.amazonaws.com/otago/otago_2019-2021_0.3m/rgb/2193/collection.json) and [Queenstown LiDAR 2016](https://nz-elevation.s3-ap-southeast-2.amazonaws.com/otago/queenstown_2016/dem_1m/2193/collection.json) by Aerial Surveys for Otago Regional Council, via Toitu Te Whenua Land Information New Zealand. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped, reprojected and resampled for the ground surface, normals and elevation inset.
+
+- **Galindez Island** - [UAV orthophoto and surface model](https://doi.org/10.5281/zenodo.3686164) by Kristaps Lamsters, Jānis Karušs, Māris Krievāns and Jurijs Ješkins, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reprojected, resampled and fitted to the local waterline. Derived normals, terrain and aerial texture. Colony positions follow [Davydenko et al.](https://uaj.uac.gov.ua/index.php/uaj/article/view/847).
+
+- **Supplemental footprints** · [Microsoft Global ML Building Footprints](https://github.com/microsoft/GlobalMLBuildingFootprints), CDLA Permissive 2.0. Projected and simplified where existing mapped buildings, roads and water leave space. Imagery-derived shapes and heights are estimates.
+- **Downloaded PC districts** · © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [Geofabrik extracts](https://download.geofabrik.de/), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Reprojected streets, rails, bridges, water and footprints. Some heights and widths are estimates. Land cover and ground use the separately credited ESA WorldCover and Copernicus elevation grids sampled every 8 metres. To request the matching district data free of charge, contact luciddreamworks.ai@gmail.com with the build ID.
+- **Chennai and Tokyo** · © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). Separate district databases under the [Open Database License 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Extracted 27 December 2026 via Overpass. Roads and paths were clipped and simplified, adjacent footprints merged, heights and widths estimated where missing, and water, access and vegetation masks rasterized. To obtain the corresponding machine-readable district databases without charge, contact luciddreamworks.ai@gmail.com with the build ID. The ODbL applies to these databases independently of the game.
+- **Paris** · © IGN, [BD TOPO](https://www.data.gouv.fr/datasets/bd-topo-r), extract of 27 December 2026 via Géoplateforme under [Licence Ouverte 2.0](https://www.etalab.gouv.fr/licence-ouverte-open-licence/). The district combines reprojected building groups, street and path centre lines, water boundaries and an interpolated elevation field. Heights are aggregated per building group. Facades are generated.
+
+- **[ESA WorldCover](https://esa-worldcover.org/en/data-access)** © ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). V200 classes were cropped, reprojected, sampled to local 32 m grids and compressed to guide land cover, water, vegetation and wildlife. See Destinations.sources.json.
+
+- **Regional relief for PC districts, Eiger, Piha and the 37 named destination grids**. Adapted from the [Copernicus GLO-30 DEM](https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions/collections-description/COP-DEM) under the [WorldDEM-30 licence](https://documentation.dataspace.copernicus.eu/APIs/SentinelHub/Data/DEM/resources/license/License-COPDEM-30.pdf). Reprojected, sampled, blended and packed. See Approaches.sources.json. Required credit follows.
+
+  > produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved.
+
+- **Copernicus Sentinel-2**. Contains modified Copernicus Sentinel data (2024). [Free and open terms](https://ewds.climate.copernicus.eu/licences/ec-sentinel). [Sentinel-2 Cloud-Optimized GeoTIFFs](https://registry.opendata.aws/sentinel-2-l2a-cogs/) provided by Element 84 via AWS on 27 December 2026. Four 13 September 2024 L2A scenes for tiles 12SUE, 12SVE, 12SUF and 12SVF were mosaicked, reprojected into the relief grid and blended with procedural strata for desktop. The Eiger and Piha approaches use Sentinel-2 L2A scenes for 32TMS (15 September and 29 July 2024) and 60HTE and 60HTD (18 March 2024). The game uses procedural materials wherever the [scene classification layer](https://sentiwiki.copernicus.eu/web/s2-processing) leaves gaps. See T_CanyonSurvey.sources.json and the T_EigerApproach and T_PihaApproach reports for source URLs and checksums.
+  > The organisations in charge of the Copernicus programme by law or by delegation do not incur any liability for any use of the Copernicus WorldDEM-30.
+
+  Further distribution requires preserving the WorldDEM-30 licence obligations, including attribution, this notice and no implied endorsement.
+
+- **US Geological Survey**. [3DEP one-third arc-second DEM](https://data.usgs.gov/datacatalog/data/USGS%3A3a81321b-c153-416f-98b7-cc8e5f0e17c3) and [one arc-second DEM](https://data.usgs.gov/datacatalog/data/USGS%3A35f9c4d4-b113-4c8d-8691-47c428c29a5b), public domain. Nine tiles were reprojected to a local azimuthal equidistant grid at 36.103 N, 112.112 W, resampled and packed. The color and strata are artistic interpretations. Source URLs and checksums are recorded in GrandCanyon.sources.json.
+- **NOAA National Centers for Environmental Information (2022)**. [ETOPO 2022 15 Arc-Second Global Relief Model](https://doi.org/10.25921/fd45-gt74), 60 arc-second surface derivative. Averaged to a four arcminute grid for flight, with the source maximum of 8,157 metres used for volcanic scale. This sampling misses individual summits. [Metadata and reuse](https://www.ncei.noaa.gov/metadata/geoportal/rest/metadata/item/gov.noaa.ngdc.mgg.dem%3Aetopo_2022/html).
+- **Natural Earth**. [Public domain terms](https://www.naturalearthdata.com/about/terms-of-use/). Physical and cultural layers were rasterized, filtered and indexed for geographic names, land, water, islands, ice, deserts and urban areas.
+
+- **Paris tower**. Heights and ground spans use the operator's [key figures](https://www.toureiffel.paris/en/the-monument/key-figures). Measured cross sections from [n42k's CC0 contribution, revision 2](https://3dmr.eu/model/4/2) guide the open truss reconstruction in `BuildParisTower`. The 2018 source mesh ends at 300 m. The game fits the decks at 57, 115 and 276 m and includes the mast to 330 m. The source GLB has SHA-256 `a6aee356284b359398691360b3aee135fc4e97381b0868c173d0fb871cf1f29b`. Only profile measurements are reused. The original texture files and the operator's illumination display are excluded.
+
+Keep the credits, links and adaptation notices with copies of the captures or derived data. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) permits commercial adaptation with attribution. The data providers do not endorse Astral Drift.
+
+- **City of Melbourne** · [2020 photomesh](https://discover.data.vic.gov.au/en_AU/dataset/city-of-melbourne-3d-textured-mesh-photomesh-2020), [CBD](https://www.arcgis.com/home/item.html?id=e13909979484474285deebb0203dc2b5) and [Southbank](https://www.arcgis.com/home/item.html?id=fe1700b8ea1642b68163b1998463d4ea), CC BY 4.0. Selected I3S tiles were reprojected into MGA zone 55 (EPSG 28355), indexed and repacked. A material softens the discontinuities in photographed reflections on the Yarra.
+- **City of Melbourne** · [Roads](https://data.melbourne.vic.gov.au/explore/assets/road-segment/), [surfaces](https://data.melbourne.vic.gov.au/explore/assets/road-segments-with-surface-type/), [2020 building footprints](https://data.melbourne.vic.gov.au/explore/assets/2020-building-footprints/), [urban forest](https://data.melbourne.vic.gov.au/explore/assets/trees-with-species-and-dimensions-urban-forest/), [lighting](https://data.melbourne.vic.gov.au/explore/assets/street-lights-with-emitted-lux-level-council-owned-lights-only/) and [street furniture](https://data.melbourne.vic.gov.au/explore/assets/street-furniture-including-bollards-bicycle-rails-bins-drinking-fountains-horse-/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped, reprojected, simplified, rasterized and adapted for procedural city geometry, inferred materials and object placement.
+- **Federal Office of Topography swisstopo** · [free geodata terms](https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices). swissALTI3D and SWISSIMAGE tiles were merged and cropped in LV95 (EPSG 2056). The Bernese Alps use a 5 m grid and 2 m imagery. Local photos at Eiger, Jungfraujoch and Lauterbrunnen are resampled to approximately 24 cm per pixel. The shader projects additional rock texture on steep faces.
+- **Piha Beach close view** · The PC inset retains the 25 cm spacing of the Auckland aerial survey credited below.
+- **Piha** · Sourced from the LINZ Data Service and licensed by the National Institute of Water and Atmospheric Research and Regional Software Holdings Limited for reuse under CC BY 4.0. [Auckland rural aerial photos, 2024](https://nz-imagery.s3-ap-southeast-2.amazonaws.com/auckland/auckland_2024_0.25m/rgb/2193/collection.json) by Aerial Surveys and [Auckland Part 1 LiDAR DEM, 2024](https://nz-elevation.s3-ap-southeast-2.amazonaws.com/auckland/auckland-part-1_2024/dem_1m/2193/collection.json) by Woolpert. Cropped and resampled in NZTM (EPSG 2193) to 1 m imagery and a 4 m grid. The original viewer fills missing sea areas at sea level. The layout version smooths the shore, infers ground cover from the survey and adds a synthetic underwater slope. See [LINZ attribution](https://www.linz.govt.nz/products-services/data/licensing-and-using-data/attributing-elevation-or-aerial-imagery-data).
+- **Poly Haven** · [Aerial Rocks 04](https://polyhaven.com/a/aerial_rocks_04) and [Kloofendal sky](https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky), [CC0](https://polyhaven.com/license). Existing game textures supply rock detail, water variation and sky.
+
+Community Data License Agreement - Permissive - Version 2.0
+
+This is the Community Data License Agreement - Permissive, Version 2.0 (the "agreement"). Data Provider(s) and Data Recipient(s) agree as follows:
+
+1. Provision of the Data
+
+1.1. A Data Recipient may use, modify, and share the Data made available by Data Provider(s) under this agreement if that Data Recipient follows the terms of this agreement.
+
+1.2. This agreement does not impose any restriction on a Data Recipient's use, modification, or sharing of any portions of the Data that are in the public domain or that may be used, modified, or shared under any other legal exception or limitation.
+
+2. Conditions for Sharing Data
+
+2.1. A Data Recipient may share Data, with or without modifications, so long as the Data Recipient makes available the text of this agreement with the shared Data.
+
+3. No Restrictions on Results
+
+3.1. This agreement does not impose any restriction or obligations with respect to the use, modification, or sharing of Results.
+
+4. No Warranty; Limitation of Liability
+
+4.1. All Data Recipients receive the Data subject to the following terms:
+
+THE DATA IS PROVIDED ON AN "AS IS" BASIS, WITHOUT REPRESENTATIONS, WARRANTIES OR CONDITIONS OF ANY KIND, EITHER EXPRESS OR IMPLIED INCLUDING, WITHOUT LIMITATION, ANY WARRANTIES OR CONDITIONS OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.
+
+NO DATA PROVIDER SHALL HAVE ANY LIABILITY FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING WITHOUT LIMITATION LOST PROFITS), HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE DATA OR RESULTS, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES.
+
+5. Definitions
+
+5.1. "Data" means the material received by a Data Recipient under this agreement.
+
+5.2. "Data Provider" means any person who is the source of Data provided under this agreement and in reliance on a Data Recipient's agreement to its terms.
+
+5.3. "Data Recipient" means any person who receives Data directly or indirectly from a Data Provider and agrees to the terms of this agreement.
+
+5.4. "Results" means any outcome obtained by computational analysis of Data, including for example machine learning models and models' insights.
