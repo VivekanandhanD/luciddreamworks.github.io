@@ -169,7 +169,12 @@ from the MOSAiC Expedition [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.9
 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 PC aerial insets. Cropped, resampled and reprojected into local metre grids.
-France: IGN, BD ORTHO, accessed 28 December 2026. Licence Ouverte 2.0.
+Roof imagery for Zurich, Hamburg, Helsinki, Amsterdam and Rio de Janeiro
+was also tiled on a 25 cm grid and blended with close-range surfaces.
+France: IGN, BD ORTHO, accessed 28 and 29 December 2026. Licence Ouverte 2.0.
+Paris, Lyon, Strasbourg and Bonifacio: 25 cm roof mosaics reprojected
+and tiled for PC. Paris roof profiles and fittings are inferred from
+BD TOPO footprints, use and roofing materials.
 Champ de Mars: IGN, BD ORTHO 2021, accessed 29 December 2026.
 Licence Ouverte 2.0. Cropped and reprojected, lawns classified and restored,
 tree rows and gravel paths reconstructed around Place Jacques-Rueff.
