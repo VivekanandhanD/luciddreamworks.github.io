@@ -160,8 +160,9 @@ The material is provided without warranties as described in section 5
 of the license. No endorsement by DigitalTris Studio is implied.
 
 PC regional approaches contain modified Copernicus Sentinel data (2024).
-Arctic ice outline templates are adapted from a July 2020 survey, rearranged
-procedurally to represent drifting sea ice. The survey does not map 90 N.
+Arctic ice outlines and cropped RGB surfaces come from a July 2020 survey.
+We extended the edges, rotated, scaled and rearranged the floes to represent
+drifting sea ice. The survey does not map 90 N.
 Neckel, Niklas; Fuchs, Niels; Birnbaum, Gerit; Hutter, Nils; Jutila, Arttu;
 Buth, Lena; von Albedyll, Luisa; Ricker, Robert; Haas, Christian (2023):
 Helicopter-borne RGB orthomosaics and photogrammetric Digital Elevation Models
@@ -241,7 +242,8 @@ satellite pyramids. Erosion and rubble are artistic approximations.
 https://commons.wikimedia.org/wiki/File:Giza3D.stl
 https://creativecommons.org/publicdomain/zero/1.0/
 
-Agra, India. TAJ MAHAL MAIN MONUMENT 3D MODEL © 2026 ARIF X TEN.
+Agra, India. TAJ MAHAL MAIN MONUMENT 3D MODEL
+© 2026 ARIF X TEN.
 https://sketchfab.com/3d-models/taj-mahal-main-monument-3d-model-92577716a915486eb99cbc68df2576d8
 CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 Adapted by Lucid Dreamworks. Adjusted vertical proportions, material
