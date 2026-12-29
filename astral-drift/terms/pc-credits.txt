@@ -56,6 +56,7 @@ https://sketchfab.com/3d-models/christ-the-redeemer-d143e5357efd42529777438d0f72
 https://creativecommons.org/licenses/by/4.0/
 Adapted from the Objaverse copy. Removed the print stand, adjusted the arm
 span, height and orientation and added a new pedestal and soapstone surface.
+Baked local shading from the adapted sculpture mesh.
 
 Rio de Janeiro aerial imagery
 Instituto Pereira Passos, PCRJ. Mosaico de trueortofotos 2019.
@@ -318,6 +319,8 @@ Local observations informed seasonality. The pair, placement and movements are s
 - **The Remarkables** - [Otago rural photography 2019-2021](https://nz-imagery.s3-ap-southeast-2.amazonaws.com/otago/otago_2019-2021_0.3m/rgb/2193/collection.json) and [Queenstown LiDAR 2016](https://nz-elevation.s3-ap-southeast-2.amazonaws.com/otago/queenstown_2016/dem_1m/2193/collection.json) by Aerial Surveys for Otago Regional Council, via Toitu Te Whenua Land Information New Zealand. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cropped, reprojected and resampled for the ground surface, normals and elevation inset.
 
 - **Galindez Island** - [UAV orthophoto and surface model](https://doi.org/10.5281/zenodo.3686164) by Kristaps Lamsters, Jānis Karušs, Māris Krievāns and Jurijs Ješkins, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Reprojected, resampled and fitted to the local waterline. Derived normals, terrain and aerial texture. Colony positions follow [Davydenko et al.](https://uaj.uac.gov.ua/index.php/uaj/article/view/847).
+
+- **Argentine Islands around Galindez (PC)**. Howat, Ian, et al. (2022), [The Reference Elevation Model of Antarctica, Mosaics, Version 2](https://doi.org/10.7910/DVN/EBW8UC), Harvard Dataverse. Polar Geospatial Center, [tile 42_06_2_1](https://pgc-opendata-dems.s3.us-west-2.amazonaws.com/rema/mosaics/v2.0/2m/42_06/42_06_2_1_2m_v2.0.json), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), accessed 29 December 2026. Cropped, reprojected and adjusted to a local waterline. Blended with drone elevations to derive terrain and surface normals. Submerged depths are reconstructed.
 
 - **Supplemental footprints** · [Microsoft Global ML Building Footprints](https://github.com/microsoft/GlobalMLBuildingFootprints), CDLA Permissive 2.0. Projected and simplified where existing mapped buildings, roads and water leave space. Imagery-derived shapes and heights are estimates.
 - **Downloaded PC districts** · © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), [Geofabrik extracts](https://download.geofabrik.de/), [ODbL 1.0](https://opendatacommons.org/licenses/odbl/1-0/). Reprojected streets, rails, bridges, water and footprints. Some heights and widths are estimates. Land cover and ground use the separately credited ESA WorldCover and Copernicus elevation grids sampled every 8 metres. To request the matching district data free of charge, contact luciddreamworks.ai@gmail.com with the build ID.
