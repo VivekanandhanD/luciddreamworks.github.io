@@ -173,6 +173,8 @@ France: IGN, BD ORTHO, accessed 28 December 2026. Licence Ouverte 2.0.
 Champ de Mars: IGN, BD ORTHO 2021, accessed 29 December 2026.
 Licence Ouverte 2.0. Cropped and reprojected, lawns classified and restored,
 tree rows and gravel paths reconstructed around Place Jacques-Rueff.
+The tower gardens use the same imagery and IGN BD TOPO pond and path
+outlines. Banks, planting, paving and surface ripples are reconstructed.
 https://www.data.gouv.fr/datasets/bd-ortho-r
 Switzerland: SWISSIMAGE ©swisstopo
 https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices
