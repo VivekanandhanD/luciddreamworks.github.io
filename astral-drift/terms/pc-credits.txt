@@ -211,6 +211,15 @@ roofs for Lower Manhattan. Surfaces regraded onto local terrain.
 https://data.cityofnewyork.us/d/tnru-abg2
 https://s-media.nyc.gov/agencies/oti/DA_WISE_GML.zip
 https://www.nyc.gov/opendata/get-started/FAQs
+City of New York, NYC Open Data. Five boroughs reconstructed from Building
+Footprints, NYC Street Centerline, borough boundaries and Parks Properties.
+Ground elevations and roof heights converted to metres. Terrain interpolated,
+streets fitted to grade and missing heights estimated. Outer facades simulated.
+https://data.cityofnewyork.us/d/5zhs-2jue
+https://data.cityofnewyork.us/d/inkn-q76z
+https://data.cityofnewyork.us/d/gthc-hcne
+https://data.cityofnewyork.us/d/enfh-gkve
+https://opendata.cityofnewyork.us/wp-content/uploads/NYC_OpenData_TechnicalStandardsManual.pdf
 
 City of Niagara Falls, 2018 Ortho-Imagery Mosaic. Cropped, resampled and
 reprojected around the falls for the local terrain.
