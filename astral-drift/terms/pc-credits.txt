@@ -183,6 +183,7 @@ The tower gardens use the same imagery and IGN BD TOPO pond and path
 outlines. Banks, planting, paving and surface ripples are reconstructed.
 https://www.data.gouv.fr/datasets/bd-ortho-r
 Switzerland: SWISSIMAGE ©swisstopo
+Zürich: Limmat banks traced from the aerial mosaic and interpolated under bridges.
 https://www.swisstopo.admin.ch/en/terms-of-use-free-geodata-and-geoservices
 Zürich buildings: swissBUILDINGS3D 3.0 Beta 2025 ©swisstopo, tiles 1091-41 and 1091-23.
 Local reprojection, street alignment, textured roofs and reconstructed facades.
