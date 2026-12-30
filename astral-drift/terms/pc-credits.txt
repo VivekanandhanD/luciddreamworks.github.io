@@ -7,8 +7,9 @@ Unreal® Engine, Copyright 1998 – 2026, Epic Games, Inc. All rights reserved.
 City Sample by Epic Games. Modular fronts fitted to the measured New York
 streets, with adapted materials, props and vehicles.
 https://www.fab.com/listings/4898e707-7855-404b-af0e-a505ee690e68
-City Sample Crowds by Epic Games. Pedestrians assembled from modular parts
-with adapted walking and idle animations. Unreal Engine use only.
+City Sample Crowds by Epic Games. Modular pedestrians and boat passengers
+use adapted walk and idle poses, Crowd_Happy facial animation and custom
+cheering gestures and rainwear. Unreal Engine use only.
 https://www.fab.com/listings/903037e9-e1ac-4f41-96e8-1683c6fa7ad4
 
 Electric Dreams Env by Epic Games. Quixel Megascans vegetation and rocks
