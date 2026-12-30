@@ -214,7 +214,10 @@ https://www.nyc.gov/opendata/get-started/FAQs
 City of New York, NYC Open Data. Five boroughs reconstructed from Building
 Footprints, NYC Street Centerline, borough boundaries and Parks Properties.
 Ground elevations and roof heights converted to metres. Terrain interpolated,
-streets fitted to grade and missing heights estimated. Outer facades simulated.
+streets fitted to grade and missing heights estimated. Approximate nearby
+NYC Department of City Planning PLUTO tax lot matches inform era, use and
+floor count. Outer facades and rooftop details are reconstructions.
+https://data.cityofnewyork.us/d/64uk-42ks
 https://data.cityofnewyork.us/d/5zhs-2jue
 https://data.cityofnewyork.us/d/inkn-q76z
 https://data.cityofnewyork.us/d/gthc-hcne
