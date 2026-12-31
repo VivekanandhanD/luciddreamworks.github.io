@@ -160,7 +160,11 @@ that material. The game's terms do not restrict rights granted by CC BY.
 The material is provided without warranties as described in section 5
 of the license. No endorsement by DigitalTris Studio is implied.
 
-PC regional approaches contain modified Copernicus Sentinel data (2024).
+Regional approaches on PC and Quest contain modified Copernicus Sentinel data (2024).
+For Melbourne, Sentinel-2 L2A tile 55HCU from 20 December and 5 November 2024
+was mosaicked, reprojected and blended with the City of Melbourne photomesh.
+Source: https://registry.opendata.aws/sentinel-2-l2a-cogs/
+Terms: https://ewds.climate.copernicus.eu/licences/ec-sentinel
 Arctic ice outlines and cropped RGB surfaces come from a July 2020 survey.
 We extended the edges, rotated, scaled and rearranged the floes to represent
 drifting sea ice. The survey does not map 90 N.
